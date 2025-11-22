@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library Management</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Library Management</h1>
+
+    <section id="books">
+      <h2>Books</h2>
+      <div class="controls">
+        <input id="search" placeholder="Search title..." />
+        <button onclick="loadBooks()">Search</button>
+      </div>
+      <ul id="book-list"></ul>
+      <h3>Add Book</h3>
+      <form id="add-book-form" onsubmit="event.preventDefault(); addBook();">
+        <input id="title" placeholder="Title" required />
+        <input id="author" placeholder="Author" required />
+        <input id="isbn" placeholder="ISBN" />
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="members">
+      <h2>Members</h2>
+      <ul id="member-list"></ul>
+      <form id="add-member-form" onsubmit="event.preventDefault(); addMember();">
+        <input id="mname" placeholder="Name" required />
+        <input id="memail" placeholder="Email" required />
+        <button type="submit">Add Member</button>
+      </form>
+    </section>
+
+    <section id="loans">
+      <h2>Active Loans</h2>
+      <ul id="loan-list"></ul>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
